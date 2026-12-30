@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="320" height="72" role="img" aria-label="Shukla Properties - Shukla Group">
+  <rect x="4" y="6" width="60" height="60" rx="12" fill="#172647"/>
+  <rect x="7" y="9" width="54" height="54" rx="9" fill="none" stroke="#C8A45D" stroke-width="1.2" stroke-opacity="0.65"/>
+  <path d="M18 52V32L30 23V52H18Z" fill="#1769AA"/>
+  <path d="M30 52V19L42 26V52H30Z" fill="#C8A45D"/>
+  <path d="M42 52V30L50 35V52H42Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="22" y="33" width="4" height="3" rx="0.5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="22" y="39" width="4" height="3" rx="0.5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="34" y="28" width="4" height="3" rx="0.5" fill="#101B35" fill-opacity="0.8"/>
+  <rect x="34" y="34" width="4" height="3" rx="0.5" fill="#101B35" fill-opacity="0.8"/>
+  <rect x="34" y="40" width="4" height="3" rx="0.5" fill="#101B35" fill-opacity="0.8"/>
+  <rect x="15" y="52" width="38" height="2.4" rx="1.2" fill="#C8A45D"/>
+  <text x="78" y="23" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="2.8" fill="#C8A45D">SHUKLA GROUP</text>
+  <text x="77" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#FFFFFF">Shukla Properties</text>
+  <text x="78" y="59" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="500" letter-spacing="1.4" fill="#CBD5E1">REAL ESTATE CONSULTANT</text>
+</svg>
